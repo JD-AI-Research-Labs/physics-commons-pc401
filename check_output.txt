@@ -1,0 +1,21 @@
+3937 bins | 116 file offsets | 37 sign blocks | 64 group elements
+30000 cells from 3 to 6 cycles/day, width 0.0001
+grid null peak 5.95175 cycles/day | p = 40/64
+U in 1e-15 fractional units | D = sqrt(F) times absolute coupling combination
+3-4 delay   0s | U max 1.502038 median 0.799967 | D max 0.0003989373
+3-4 delay 432s | U max 1.836375 median 0.977449 | D max 0.0004956318
+3-4 delay 864s | U max 2.362168 median 1.260144 | D max 0.0006538924
+3-4 Gaussian  | U max 24.512408 median 10.517452 | D max 0.006169779
+4-5 delay   0s | U max 1.245304 median 0.734654 | D max 0.0004411652
+4-5 delay 432s | U max 1.635189 median 0.954224 | D max 0.0005792997
+4-5 delay 864s | U max 2.380587 median 1.363810 | D max 0.0008634875
+4-5 Gaussian  | U max 25.226093 median 11.338331 | D max 0.009100336
+5-6 delay   0s | U max 1.312257 median 0.772579 | D max 0.0006023948
+5-6 delay 432s | U max 1.877614 median 1.074875 | D max 0.0008619232
+5-6 delay 864s | U max 3.298851 median 1.748919 | D max 0.001514345
+5-6 Gaussian  | U max 33.623082 median 15.661888 | D max 0.0150359
+3-6 delay   0s | U max 1.502038 median 0.768325 | D max 0.0006023948
+3-6 delay 432s | U max 1.877614 median 0.999230 | D max 0.0008619232
+3-6 delay 864s | U max 3.298851 median 1.426880 | D max 0.001514345
+3-6 Gaussian  | U max 33.623082 median 12.261162 | D max 0.0150359
+mass band 1.4359957e-19 to 2.8719915e-19 eV/c^2

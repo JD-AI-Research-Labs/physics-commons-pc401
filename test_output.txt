@@ -1,0 +1,3 @@
+3.00 cycles/day injection, coverage on orbit 64/64
+6.00 cycles/day injection, coverage on orbit 64/64
+PASS: Walsh closure, seven explicit SVD and score checks, two injection orbits
